@@ -1,0 +1,38 @@
+html,body,#root {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.container {
+  padding: 16px;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th, .table td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align:left;
+}
+.input {
+  padding: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:12px;
+}
+.small {
+  font-size:0.9rem;
+}
+.flex { display:flex; gap:12px; }
+.col { flex:1; }
+.right { text-align:right; }

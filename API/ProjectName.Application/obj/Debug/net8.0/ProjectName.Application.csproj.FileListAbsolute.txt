@@ -1,0 +1,17 @@
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\bin\Debug\net8.0\ProjectName.Application.deps.json
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\bin\Debug\net8.0\ProjectName.Application.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\bin\Debug\net8.0\ProjectName.Application.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\bin\Debug\net8.0\ProjectName.Domain.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\bin\Debug\net8.0\ProjectName.Infrastructure.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\bin\Debug\net8.0\ProjectName.Domain.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\bin\Debug\net8.0\ProjectName.Infrastructure.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ProjectName.Application.csproj.AssemblyReference.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ProjectName.Application.GeneratedMSBuildEditorConfig.editorconfig
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ProjectName.Application.AssemblyInfoInputs.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ProjectName.Application.AssemblyInfo.cs
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ProjectName.Application.csproj.CoreCompileInputs.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ProjectN.24D07954.Up2Date
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ProjectName.Application.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\refint\ProjectName.Application.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ProjectName.Application.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Application\obj\Debug\net8.0\ref\ProjectName.Application.dll

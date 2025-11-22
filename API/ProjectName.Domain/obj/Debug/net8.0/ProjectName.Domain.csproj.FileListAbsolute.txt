@@ -1,0 +1,11 @@
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\bin\Debug\net8.0\ProjectName.Domain.deps.json
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\bin\Debug\net8.0\ProjectName.Domain.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\bin\Debug\net8.0\ProjectName.Domain.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\obj\Debug\net8.0\ProjectName.Domain.GeneratedMSBuildEditorConfig.editorconfig
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\obj\Debug\net8.0\ProjectName.Domain.AssemblyInfoInputs.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\obj\Debug\net8.0\ProjectName.Domain.AssemblyInfo.cs
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\obj\Debug\net8.0\ProjectName.Domain.csproj.CoreCompileInputs.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\obj\Debug\net8.0\ProjectName.Domain.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\obj\Debug\net8.0\refint\ProjectName.Domain.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\obj\Debug\net8.0\ProjectName.Domain.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Domain\obj\Debug\net8.0\ref\ProjectName.Domain.dll

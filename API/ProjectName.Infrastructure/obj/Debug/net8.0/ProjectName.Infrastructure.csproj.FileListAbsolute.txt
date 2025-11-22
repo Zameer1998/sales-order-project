@@ -1,0 +1,17 @@
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\bin\Debug\net8.0\ProjectName.Infrastructure.deps.json
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\bin\Debug\net8.0\ProjectName.Infrastructure.runtimeconfig.json
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\bin\Debug\net8.0\ProjectName.Infrastructure.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\bin\Debug\net8.0\ProjectName.Infrastructure.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\bin\Debug\net8.0\ProjectName.Domain.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\bin\Debug\net8.0\ProjectName.Domain.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectName.Infrastructure.csproj.AssemblyReference.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectName.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectName.Infrastructure.AssemblyInfoInputs.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectName.Infrastructure.AssemblyInfo.cs
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectName.Infrastructure.csproj.CoreCompileInputs.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectN.C9340407.Up2Date
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectName.Infrastructure.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\refint\ProjectName.Infrastructure.dll
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectName.Infrastructure.pdb
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ProjectName.Infrastructure.genruntimeconfig.cache
+H:\company assaignment\SPILL\sales-order-project\API\ProjectName.Infrastructure\obj\Debug\net8.0\ref\ProjectName.Infrastructure.dll
